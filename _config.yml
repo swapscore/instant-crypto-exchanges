@@ -1,0 +1,8 @@
+title: Instant crypto exchanges, rated
+description: Instant crypto exchanges without sign-up, rated by KYC risk, AML holds and user reviews.
+lang: en
+theme: jekyll-theme-primer
+plugins:
+  - jekyll-relative-links
+relative_links:
+  enabled: true
